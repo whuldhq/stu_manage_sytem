@@ -1,0 +1,19 @@
+Monday:
+- Math: 09:00 - 10:30
+- English: 10:45 - 12:15
+
+Tuesday:
+- Physics: 13:30 - 15:00
+- Chemistry: 15:15 - 16:45
+
+Wednesday:
+- Biology: 09:00 - 10:30
+- History: 10:45 - 12:15
+
+Thursday:
+- Geography: 13:30 - 15:00
+- PE: 15:15 - 16:45
+
+Friday:
+- Art: 09:00 - 10:30
+- Music: 10:45 - 12:15
